@@ -1,0 +1,8 @@
+#!/home/albertbyrone/Documents/2026/microai/aspen__weak_password_001/image_build/virtual/bin/python3.12
+# -*- coding: utf-8 -*-
+import re
+import sys
+from markdown_it.cli.parse import main
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.exit(main())
